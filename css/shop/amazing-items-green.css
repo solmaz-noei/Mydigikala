@@ -1,0 +1,31 @@
+.market-deals {
+  width: min(100%, 1300px);
+  height: 300px;
+  margin: 10px auto;
+  padding: 20px;
+  box-sizing: border-box;
+  background-color: #79bc32;
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  overflow: hidden;
+  direction: rtl;
+}
+
+.shop-amazing-card {
+  cursor: pointer;
+}
+
+.market-deals .swiper-button-next,
+.market-deals .swiper-button-prev {
+  color: #79bc32;
+}
+
+.market-deals .shop-percentage {
+  background-color: #558b2f;
+}
+
+.market-deals .shop-arrow-more-box {
+  border: 1.6px solid #1672dd;
+}

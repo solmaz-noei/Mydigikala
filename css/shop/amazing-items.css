@@ -1,0 +1,291 @@
+.daily-deals {
+  width: min(100%, 1300px);
+  height: 300px;
+  margin: 10px auto;
+  padding: 20px;
+  box-sizing: border-box;
+  background-color: #d92f4e;
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  overflow: hidden;
+  direction: rtl;
+}
+.daily-deals-track {
+  flex: 1;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+  padding: 0 10px;
+  box-sizing: border-box;
+}
+
+.daily-deals-track .swiper-wrapper {
+  align-items: stretch;
+}
+
+.shop-amazing-card {
+  width: 160px;
+  height: 250px;
+  background-color: #ffffff;
+  border-radius: 0;
+  padding: 10px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.daily-deals-track .shop-amazing-card:first-child {
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.daily-deals-track .shop-amazing-card:last-child {
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+
+.shop-amazing-card img {
+  width: 100%;
+  height: 100px;
+  object-fit: contain;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.shop-amazing-text {
+  font-size: 12px;
+  height: 40px;
+  line-height: 1.7;
+  color: #414141;
+  margin: 0;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
+
+.shop-price-container {
+  width: 100%;
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0px;
+  padding-top: 30px;
+  .shop-tooman {
+    width: 15px;
+    height: 15px;
+    display: inline;
+    margin: 0;
+  }
+  .shop-percentage {
+    display: flex;
+    width: 40px;
+    height: 20px;
+    border-radius: 20px;
+    background-color: #d32f2f;
+    margin: 0 0 0 10px;
+    p {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 11px;
+      margin: 0 9.45px 0 0;
+      color: white;
+    }
+  }
+}
+
+.shop-left-price-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .shop-final-price {
+    margin: 0 5px;
+  }
+}
+
+.shop-old-price {
+  font-size: 11px;
+  color: #999;
+  text-decoration: line-through;
+  padding: 0 0 0 20px;
+  margin: 0 60px 0 0;
+}
+
+.shop-final-price {
+  display: inline;
+  font-size: 13px;
+  font-weight: bold;
+  color: #222;
+}
+
+/* دکمههای Swiper */
+.daily-deals-track .swiper-button-next,
+.daily-deals-track .swiper-button-prev {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.95);
+  color: #d92f4e;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.daily-deals-track .swiper-button-next::after,
+.daily-deals-track .swiper-button-prev::after {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.daily-deals-track .swiper-button-next {
+  left: 6px;
+  right: auto;
+}
+
+.daily-deals-track .swiper-button-prev {
+  right: 6px;
+  left: auto;
+}
+
+.daily-deals-track .swiper-button-next:hover,
+.daily-deals-track .swiper-button-prev:hover {
+  background: #ffffff;
+}
+
+/* more as the last cart of amazing items*/
+.shop-more-box-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  background: #fff;
+}
+
+.shop-arrow-more-box {
+  width: 60px;
+  height: 60px;
+  border: 1.6px solid #1672dd;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.shop-arrow-more {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+
+.shop-amazing-more-text {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #363636;
+  text-align: center;
+  font-weight: 500;
+}
+
+.shop-amazing-card:last-child .shop-arrow-more-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.shop-amazing-card:last-child .shop-arrow-more {
+  width: 30px;
+  height: 30px;
+  margin: 0;
+}
+
+.shop-amazing-right {
+  width: 200px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.shop-amazing-banner {
+  width: 180px;
+  height: auto;
+  display: block;
+}
+
+.shop-amazing-text-banner {
+  width: 100px;
+}
+
+.shop-amazing-icon {
+  width: 80px;
+}
+
+.shop-amazing-right-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 5px;
+  .shop-see-more {
+    width: 100px;
+    height: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    .shop-see-more-text {
+      color: white;
+      font-size: 13px;
+      text-decoration: none;
+    }
+    .shop-arrow {
+      width: 20px;
+    }
+  }
+}
+
+.deal-clock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.shop-countdown {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  direction: ltr;
+}
+
+.shop-time-box {
+  width: 25px;
+  height: 25px;
+  background: #fff;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 600;
+  color: #363636;
+}
+
+.shop-timer-sep {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1;
+  margin-top: -2px;
+}

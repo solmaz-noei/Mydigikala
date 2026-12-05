@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face{
+    font-family: Iran;
+    src: url(../Fonts/iranyekanwebregular.woff);
+}
+
+:root {
+    --font-family: Iran;
+}
+.wrapper{
+    width: 100%;
+}
+.swiper-rtl .swiper-button-next,
+.swiper-rtl ~ .swiper-button-next,
+.swiper-button-prev,
+.swiper-button-prev {
+  width: 40px;
+  height: 40px;
+  background-color: white;
+  border: 1px solid lightgrey;
+  border-radius: 50%;
+  margin-left: 10px;
+  margin-right: 10px;
+  svg {
+    width: 15px;
+    height: 15px;
+    path {
+      fill: #2b2b2b;
+    }
+  }
+}
+.swiper-button-disabled {
+  opacity: 0 !important;
+}
+.bgChange{
+  background-color: #db304e;
+}
+.borderRTR{
+  border-radius: 0 10px 10px 0  ;
+}

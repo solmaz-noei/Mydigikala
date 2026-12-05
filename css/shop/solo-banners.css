@@ -1,0 +1,13 @@
+.shop-solo-banner {
+  display: flex;
+  flex-direction: row;
+  width: min(100%, 1300px);
+  height: 160px;
+  margin: 10px auto;
+  img {
+    width: min(100%, 1300px);
+    height: 160px;
+    border-radius: 25px;
+    cursor: pointer;
+  }
+}

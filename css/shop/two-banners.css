@@ -1,0 +1,15 @@
+.shop-two-banners-wrapper {
+  display: flex;
+  flex-direction: row;
+  row-gap: 16px;
+  width: min(100%, 1300px);
+  height: 275px;
+  justify-content: space-between;
+  margin: 10px auto;
+  img {
+    width: 644px;
+    height: 257.6px;
+    border-radius: 25px;
+    cursor: pointer;
+  }
+}
