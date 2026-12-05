@@ -1,3 +1,5 @@
+import Swiper from "swiper/bundle";
+
 const compactSlides = {
   480: { slidesPerView: 2.5 },
   768: { slidesPerView: 4 },
