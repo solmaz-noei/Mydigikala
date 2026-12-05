@@ -500,3 +500,43 @@ html, body {
     height: auto;
   }
 }
+
+.header .header-search .header-search-input {
+  position: relative;
+}
+
+.header .header-search .header-search-input input {
+  padding-inline-start: 40px;
+}
+
+.header-search-symbol {
+  position: absolute;
+  inset-inline-start: 17px;
+  inset-block-start: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.header .header-menu .header-menu-right div a {
+  column-gap: 7px;
+}
+
+.header-menu-right .header-link-symbol {
+  width: 19px;
+  height: 19px;
+  flex: 0 0 19px;
+  opacity: 0.55;
+}
+
+.department-picker > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.department-picker .header-link-symbol {
+  opacity: 0.85;
+}
